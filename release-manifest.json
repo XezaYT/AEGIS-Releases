@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "productName": "AEGIS AI",
+  "version": "1.0.0",
+  "fileVersion": "1.0.0.0",
+  "architecture": "win-x64",
+  "targetFramework": "net10.0-windows",
+  "commitSha": "2d044a9970698addaa388987f9d4138241fbdfcc",
+  "generatedUtc": "2026-12-17T01:46:00.3392429+00:00",
+  "signingStatus": "Unsigned - Authenticode signature verification and trusted publisher distribution pending",
+  "signed": false,
+  "artifacts": [
+    {
+      "fileName": "AEGIS-1.0.0-win-x64-framework-dependent-unsigned.zip",
+      "sizeBytes": 11133279,
+      "sha256": "a45ac897850c41933c93f26a26f390e2c3873f6ba57a7505d70c53278aa9ffe7",
+      "architecture": "win-x64",
+      "signed": false
+    },
+    {
+      "fileName": "AEGIS-1.0.0-win-x64-portable-unsigned.zip",
+      "sizeBytes": 89060891,
+      "sha256": "e6e27906cf11aca019c2f7cbcc0049d9142e1429eaff947181a1263aca26e6a4",
+      "architecture": "win-x64",
+      "signed": false
+    },
+    {
+      "fileName": "AEGIS-Setup-1.0.0-win-x64-unsigned.exe",
+      "sizeBytes": 64866751,
+      "sha256": "6de4dbb1dbd9a1742f35fe0c0b4b1c14869156b372612dee97a39958088cf466",
+      "architecture": "win-x64",
+      "signed": false
+    },
+    {
+      "fileName": "RELEASE_NOTES_v1.0.0.md",
+      "sizeBytes": 3210,
+      "sha256": "29cdd7ecd2e7d51a7319b8b2706eb09b4f0abe3c0fa434ab978404a24d0f7118",
+      "architecture": "win-x64",
+      "signed": false
+    },
+    {
+      "fileName": "THIRD_PARTY_NOTICES.md",
+      "sizeBytes": 3758,
+      "sha256": "8a200fddafa3d90ef4a94769c6546a08c7eb314e71b13403115171655c9f2899",
+      "architecture": "win-x64",
+      "signed": false
+    }
+  ],
+  "knownLimitations": [
+    "Binaries are unsigned release artifacts unless explicitly signed with a trusted Authenticode certificate.",
+    "Physical Windows 11 laptop validation (ASUS TUF Gaming F17 i5-11400H / RTX 2050) must be run directly on target hardware."
+  ]
+}
